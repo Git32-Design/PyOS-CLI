@@ -1,0 +1,4 @@
+Contributor "Git32-Design"
+Latest 2026-5-16
+Description "Display description of all the commands."
+Usage "help [scripts|workers]"

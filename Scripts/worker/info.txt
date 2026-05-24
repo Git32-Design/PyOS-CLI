@@ -1,0 +1,4 @@
+Contributor "Git32-Design"
+Latest 2026-5-22
+Description "Active some workers."
+Usage "worker <workerName>"

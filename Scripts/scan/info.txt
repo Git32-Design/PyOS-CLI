@@ -1,0 +1,4 @@
+Contributor "Git32-Design"
+Latest 2026-5-17
+Description "Scan scripts and workers, then output the object list."
+Usage "scan [scripts|workers]"

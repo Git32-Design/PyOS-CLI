@@ -1,0 +1,4 @@
+Contributor "Git32-Design"
+Latest 2026-5-24
+Description "Display information of system(.eg CPU, Memory...)"
+Usage "system"
